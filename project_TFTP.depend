@@ -1,0 +1,17 @@
+# depslib dependency file v1.0
+1745357402 source:c:\users\hp\desktop\project_tftp\main.c
+	<stdio.h>
+	<winsock2.h>
+	"tftp_server.h"
+
+1745196644 c:\users\hp\desktop\project_tftp\tftp_server.h
+	"winsock2.h"
+
+1745357436 source:c:\users\hp\desktop\project_tftp\tftp_server.c
+	"tftp_server.h"
+	<stdio.h>
+	<stdint.h>
+	<string.h>
+	<io.h>
+	<stdlib.h>
+
